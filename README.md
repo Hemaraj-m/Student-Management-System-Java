@@ -41,7 +41,7 @@ This application runs through a menu-driven console interface, allowing users to
 1. Clone this repository:
 
    ```bash
-   git clone <your-repository-url>
+   git clone [<your-repository-url>](https://github.com/Hemaraj-m/Student-Management-System-Java/blob/main/StudentManagementSystem.java)
    ```
 
 2. Open the project in your preferred Java IDE.
