@@ -41,7 +41,8 @@ This application runs through a menu-driven console interface, allowing users to
 1. Clone this repository:
 
    ```bash
-   git clone [<your-repository-url>](https://github.com/Hemaraj-m/Student-Management-System-Java/blob/main/StudentManagementSystem.java)
+   https://github.com/Hemaraj-m/Student-Management-System-Java
+
    ```
 
 2. Open the project in your preferred Java IDE.
@@ -49,13 +50,13 @@ This application runs through a menu-driven console interface, allowing users to
 3. Compile the Java file:
 
    ```bash
-   javac Main.java
+   javac StudentManagementSystem.java
    ```
 
 4. Run the application:
 
    ```bash
-   java Main
+   java StudentManagementSystem
    ```
 
 ## 🎯 What I Learned
